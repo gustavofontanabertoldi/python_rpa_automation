@@ -1,0 +1,21 @@
+[project]
+name = "rpa-teste"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Gustavo Fontana Bertoldi",email = "gustavobertoldi20@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pandas (>=3.0.3,<4.0.0)",
+    "openpyxl (>=3.1.5,<4.0.0)",
+    "playwright (>=1.60.0,<2.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "rpa_teste", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
